@@ -1,0 +1,188 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+
+#header{
+    height: 13%;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: white;
+}
+
+.texts{
+    color: rgb(6, 6, 180);
+    display: flex;
+}
+
+.texts:hover{
+    color: lightblue;
+}
+
+
+#ContactDetails{
+    font-weight: lighter;
+}
+
+#login{
+    display: flex;
+    padding: 10px;
+    border-radius: 50px;
+}
+
+#login:hover{
+    background-color: lightblue;
+}
+
+#logo{
+    height: 70%;
+}
+
+#logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.icons{
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.icons:hover{
+    background-color: lightblue;
+}
+
+#TryForFree{
+    color: white;
+    padding: 10px;
+    background-color: green;
+}
+
+#TryForFree:hover{
+    background-color: rgb(1, 38, 1);
+}
+
+#FakeHeader{
+    height: 13%;
+    width: 100%;
+}
+
+#page1{
+    height: 87%;
+    width: 100%;
+}
+
+#strip{
+    width: 100%;
+    height: 10%;
+    background-color: rgb(6, 6, 77);
+    color: white;
+    text-align: center;
+    font-size: x-large;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#content{
+    height: 75%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#box1{
+    height: 90%;
+    width: 47%;
+    background-color: white;
+}
+
+#box2{
+    height: 90%;
+    width: 47%;
+    background-color: aqua;
+}
+
+#tagline{
+    height: 15%;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    color: rgb(10, 10, 61);
+    background-color: white;
+    font-size: large;
+}
+
+#box1 h1{
+    color: rgb(5, 5, 125);
+    font-size: 50px;
+    margin: 4%;
+}
+
+#box1 p{
+    font-size: large;
+    margin: 2%;
+    padding: 2%;
+}
+
+#box2 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#buttons{
+    display: flex;
+    padding: 2%;
+}
+
+#button1{
+    text-align: center;
+    margin: 10px;
+    width: 23%;
+    padding: 10px 20px;
+    color: white;
+    background-color: rgb(22, 135, 173);
+    border-radius: 5px;
+}
+
+#button1:hover{
+    background-color: rgb(2, 2, 188);
+}
+
+#button2{
+    border-radius: 5px;
+    text-align: center;
+    margin: 10px;
+    width: 23%;
+    padding: 10px 20px;
+    color: rgb(22, 135, 173);
+    border: 1px solid rgb(22, 135, 173);
+}
+
+#button2:hover{
+    background-color: lightblue;
+    color:rgb(7, 63, 82);
+    border-color: rgb(7, 63, 82);
+}
+
